@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: #2f8f87;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    width: 420px;
+    color: white;
+    text-align: center;
+}
+
+.logo {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.logo span {
+    font-weight: bold;
+}
+
+h1 {
+    margin: 10px 0;
+}
+
+.subtitle {
+    font-size: 14px;
+    opacity: 0.9;
+    margin-bottom: 30px;
+}
+
+form {
+    text-align: left;
+}
+
+label {
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 6px 0 15px;
+    border-radius: 6px;
+    border: none;
+    background: #3fa49c;
+    color: white;
+}
+
+input::placeholder {
+    color: #dff3f1;
+}
+
+.password-box {
+    position: relative;
+}
+
+.eye {
+    position: absolute;
+    right: 12px;
+    top: 12px;
+    cursor: pointer;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.options a {
+    color: #dff3f1;
+    text-decoration: none;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #6bc1bb;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #7fd3cc;
+}
+
+.ealbania {
+    margin-top: 25px;
+    font-size: 14px;
+    cursor: pointer;
+}
+

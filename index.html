@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <title>SMIP - Hyrje</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="logo">
+        🎓 <span>SMIP</span>
+    </div>
+
+    <h1>Mirë se vini!</h1>
+    <p class="subtitle">Sistemi i Menaxhimit të Informacionit Parauniversitar</p>
+
+    <form onsubmit="login(event)">
+        <label>Përdoruesi</label>
+        <input type="text" placeholder="Përdoruesi" required>
+
+        <label>Fjalëkalimi</label>
+        <div class="password-box">
+            <input type="password" placeholder="Fjalëkalimi" required>
+            <span class="eye">👁</span>
+        </div>
+
+        <div class="options">
+            <label>
+                <input type="checkbox"> Më mbaj mend
+            </label>
+            <a href="#">Harrova fjalëkalimin?</a>
+        </div>
+
+        <button type="submit">→ Hyr</button>
+    </form>
+
+    <div class="ealbania">
+        🔴 Identifikohu nëpërmjet E-Albania
+    </div>
+</div>
+
+<script>
+function login(e) {
+    e.preventDefault();
+    window.location.href = "dashboard.html";
+}
+</script>
+
+</body>
+</html>
